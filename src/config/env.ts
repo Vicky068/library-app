@@ -9,4 +9,4 @@ export const ENV = {
   DEBUG_MODE: 'true',
 };
 
-export const API_BASE_URL = 'http://147.93.159.78:5000';
+export const API_BASE_URL = 'http://147.93.159.78:5000/api';
