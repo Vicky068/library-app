@@ -22,7 +22,22 @@
       },
       "edgeToEdgeEnabled": true,
       "predictiveBackGestureEnabled": false,
-      "package": "com.anonymous.library"
+      "package": "com.anonymous.library",
+      "usesCleartextTraffic": true,
+      "permissions": [
+        "INTERNET",
+        "ACCESS_NETWORK_STATE"
+      ],
+      "networkSecurityConfig": {
+        "cleartextTrafficPermitted": true,
+        "domainConfig": [
+          {
+            "domain": "147.93.159.78",
+            "includeSubdomains": true,
+            "cleartextTrafficPermitted": true
+          }
+        ]
+      }
     },
     "web": {
       "favicon": "./assets/favicon.png"
