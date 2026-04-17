@@ -1,5 +1,6 @@
 {
   "name": "library",
+  "description": "React Native app for library member management, plans, payments, and invoicing",
   "license": "0BSD",
   "version": "1.0.0",
   "main": "index.ts",
@@ -42,5 +43,11 @@
     "@types/react": "~19.1.10",
     "typescript": "~5.9.2"
   },
+  "keywords": [
+    "react-native",
+    "expo",
+    "library-management",
+    "mobile-app"
+  ],
   "private": true
 }
